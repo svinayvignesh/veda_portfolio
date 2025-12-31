@@ -1,0 +1,246 @@
+{
+  "categories": [
+    {
+      "slug": "workplace",
+      "title": "Workplace",
+      "projects": [
+        {
+          "slug": "oxane",
+          "title": "Oxane",
+          "type": "Workplace Design",
+          "location": "",
+          "area": "",
+          "images": [
+            "a.png",
+            "b.png",
+            "c.png",
+            "d.png",
+            "e.png",
+            "f.png",
+            "g.png",
+            "h.png",
+            "i.png",
+            "j.png",
+            "k.png",
+            "l.png",
+            "m.png",
+            "n.png",
+            "o.png",
+            "p.png",
+            "q.png",
+            "r.png",
+            "s.png",
+            "t.png",
+            "u.png",
+            "v.png",
+            "w.png",
+            "x.png",
+            "y.png"
+          ]
+        },
+        {
+          "slug": "ankura",
+          "title": "Ankura",
+          "type": "Workplace Design",
+          "location": "Gurugram, Haryana",
+          "area": "3713 sqft.",
+          "images": [
+            "a.png",
+            "b.png",
+            "c.png",
+            "d.png",
+            "e.png",
+            "f.png",
+            "g.png",
+            "h.png",
+            "i.png",
+            "j.png",
+            "k.png",
+            "l.png",
+            "m.png"
+          ]
+        },
+        {
+          "slug": "tredence-analytics",
+          "title": "Tredence Analytics",
+          "type": "Workplace Design",
+          "location": "",
+          "area": "",
+          "images": [
+            "AA.png",
+            "AB.png",
+            "BA.png",
+            "BB.png",
+            "CA.png",
+            "CC.png",
+            "DA.png",
+            "DD.png",
+            "EA.png",
+            "EE.png",
+            "FA.png",
+            "FF.png",
+            "GA.png",
+            "GG.png",
+            "HA.png",
+            "HH.png",
+            "IA.png",
+            "II.png",
+            "JA.png",
+            "JJ.png",
+            "KA.png",
+            "KK.png",
+            "LA.png",
+            "LL.png",
+            "MA.png",
+            "MM.png",
+            "NA.png",
+            "OA.png",
+            "OO.png",
+            "PA.png",
+            "PP.png"
+          ]
+        },
+        {
+          "slug": "seismic-hyderabad",
+          "title": "Seismic Hyderabad",
+          "type": "Workplace Design",
+          "location": "",
+          "area": "",
+          "images": [
+            "a.png",
+            "b.png",
+            "c.png",
+            "d.png",
+            "e.png",
+            "f.png",
+            "g.png",
+            "h.png",
+            "i.png",
+            "j.png",
+            "k.png",
+            "l.png",
+            "m.png",
+            "n.png",
+            "o.png",
+            "p.png",
+            "q.png",
+            "r.png",
+            "s.png",
+            "t.png",
+            "u.png",
+            "v.png",
+            "w.png",
+            "x.png",
+            "y.png",
+            "z.png",
+            "za.png"
+          ]
+        },
+        {
+          "slug": "avendus",
+          "title": "Avendus",
+          "type": "Workplace Design",
+          "location": "",
+          "area": "",
+          "images": [
+            "A.png",
+            "B.png",
+            "C.png",
+            "D.png",
+            "E.png",
+            "F.png",
+            "G.png",
+            "H.png",
+            "I.png",
+            "J.png",
+            "K.png",
+            "L.png",
+            "M.png",
+            "N.png",
+            "O.png",
+            "P.png",
+            "Q.png",
+            "R.png",
+            "S.png",
+            "T.png",
+            "U.png",
+            "V.png",
+            "W.png"
+          ]
+        },
+        {
+          "slug": "velocity-common-cafeteria",
+          "title": "Velocity Common Cafeteria",
+          "type": "Workplace Design",
+          "location": "",
+          "area": "",
+          "images": [
+            "A.png",
+            "B.png",
+            "C.png",
+            "D.png",
+            "E.png",
+            "F.png",
+            "G.png",
+            "H.png",
+            "I.png",
+            "J.png",
+            "K.png",
+            "L.png",
+            "M.png",
+            "N.png",
+            "O.png",
+            "P.png",
+            "Q.png",
+            "R.png"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Commercial",
+      "projects": [
+        {
+          "slug": "mec-art-gallery",
+          "title": "MEC Art Gallery",
+          "type": "Commercial Design",
+          "location": "",
+          "area": "",
+          "images": []
+        },
+        {
+          "slug": "the-grammar-room",
+          "title": "The Grammar Room",
+          "type": "Commercial Design",
+          "location": "",
+          "area": "",
+          "images": []
+        }
+      ]
+    },
+    {
+      "slug": "residential",
+      "title": "Residential",
+      "projects": [
+        {
+          "slug": "lounge",
+          "title": "Lounge",
+          "type": "Residential Design",
+          "location": "",
+          "area": "",
+          "images": []
+        },
+        {
+          "slug": "the-outhouse",
+          "title": "The Outhouse",
+          "type": "Residential Design",
+          "location": "",
+          "area": "",
+          "images": []
+        }
+      ]
+    }
+  ]
+}
+

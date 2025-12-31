@@ -1,0 +1,45 @@
+{
+  "nav": {
+    "introduction": "Introduction",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "quote": "Good design starts with empathy but great design ends with impact.",
+    "greeting": "Hello there !",
+    "name": "I am Vedanti Bhat",
+    "title": "Interior Designer & Workplace Strategist",
+    "bio": "An industrial design graduate with a refined focus on interior and workplace design. \n Over the past 2.5 years, I've developed a strong foundation in crafting spaces that balance aesthetic appeal with strategic intent. \n My current focus on workplace strategy allows me to merge design intuition with strategic insight, crafting dynamic and human-centered spaces that align people, culture, and business goals. \n Skilled in design development, client coordination, and project execution, I bring a well-rounded understanding of design processes from concept to completion."
+  },
+  "education": {
+    "title": "EDUCATION",
+    "items": [
+      {
+        "period": "2024-2026 (Expected)",
+        "degree": "PGDM - Construction & Project Management",
+        "institution": "MIT School of Distance Education",
+        "description": "Currently pursuing a PGDM in Construction and Project Management, developing skills in project planning, coordination, and execution within the built environment. Coursework focuses on project scheduling and stakeholder coordination to support end-to-end delivery of design and construction projects."
+      },
+      {
+        "period": "2019-2023",
+        "degree": "B.Des Industrial Design (Interior Space Design)",
+        "institution": "Symbiosis International University",
+        "description": "Completed a Bachelor of Design in Industrial Design with a specialization in Interior Space Design at Symbiosis International University. Built a strong foundation in spatial planning, user-centric design, materials, and detailing."
+      }
+    ]
+  },
+  "social": {
+    "title": "Let's Get Social",
+    "cvLabel": "Download CV",
+    "links": {
+      "facebook": "https://www.facebook.com/missvedanti",
+      "twitter": "https://x.com/missvedanti",
+      "linkedin": "https://www.linkedin.com/in/missvedanti/",
+      "instagram": "https://www.instagram.com/missvedanti"
+    }
+  },
+  "footer": {
+    "copyright": "© 2035 by Vedanti Bhat. Powered and secured by Wix"
+  }
+}
+
