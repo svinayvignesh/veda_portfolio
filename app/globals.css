@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth selection:bg-accent selection:text-white;
+  }
+  
+  body {
+    @apply bg-bg dark:bg-bg-dark text-fg dark:text-fg-inverted antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+    transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-accent;
+  }
+}
+
+@layer components {
+  /* Standardized Typography - Prevents size shifting in Dark Mode */
+  .heading-display { @apply text-display font-serif font-bold text-fg dark:text-fg-inverted; }
+  .heading-1 { @apply text-h1 font-serif font-bold text-fg dark:text-fg-inverted; }
+  .heading-2 { @apply text-h2 font-serif font-bold text-fg dark:text-fg-inverted; }
+  .heading-3 { @apply text-h3 font-serif font-medium text-fg dark:text-fg-inverted; }
+  
+  .text-body-p { @apply text-body text-fg/80 dark:text-fg-inverted/80 leading-relaxed; }
+  .text-meta { @apply text-small text-fg/60 dark:text-fg-inverted/60 uppercase tracking-widest font-medium; }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .perspective-2000 {
+    perspective: 2000px;
+  }
+  
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
